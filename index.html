@@ -398,7 +398,7 @@
     <div class="wrap">
 
       <header>
-        <div class="dateline">数据核查于 2026-11-22 · 静态快照，打开后不会自动更新</div>
+        <div class="dateline">数据核查于 2026-11-29 · 静态快照，打开后不会自动更新</div>
         <h1>你常用的 AI 编程工具，<br />到 2026 年 11 月变成了什么样</h1>
         <p class="lede">覆盖 DeepSeek 模型与 Harness、Cursor、Codex、Antigravity、WorkBuddy、Hermes 七项，另在「其他」页收了 Kimi、GLM、Qwen、Trae、MiniMax、文心 / Comate、Claude Code、Copilot、Windsurf、Cline / Roo Code、Aider / OpenHands、Kiro 共 12 条。先说最重要的一条：<strong>你说的「DeepSeek V4.1 Flash」是官方正式名</strong>，当前线上版本是 10 月 17 日的检查点 V4.1-Flash-1017，API 模型名 <code>deepseek-flash</code>，也是目前性价比最高的编程模型之一。</p>
       </header>
@@ -409,13 +409,13 @@
           <button type="button" class="tab-btn" role="tab" id="tab-deepseek" data-tab="deepseek" aria-controls="panel-deepseek" aria-selected="false" tabindex="-1"><span class="tab-text">DeepSeek<span class="tab-sub">模型</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-harness" data-tab="harness" aria-controls="panel-harness" aria-selected="false" tabindex="-1"><span class="tab-text">Harness<span class="tab-sub">DeepSeek · dsh</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-cursor" data-tab="cursor" aria-controls="panel-cursor" aria-selected="false" tabindex="-1"><span class="tab-text">Cursor<span class="tab-sub">编辑器</span></span></button>
-          <button type="button" class="tab-btn" role="tab" id="tab-codex" data-tab="codex" aria-controls="panel-codex" aria-selected="false" tabindex="-1"><span class="tab-text">Codex<span class="tab-sub">OpenAI</span></span></button>
-          <button type="button" class="tab-btn has-update" role="tab" id="tab-antigravity" data-tab="antigravity" data-update="2026-11-30" aria-controls="panel-antigravity" aria-selected="false" tabindex="-1"><span class="tab-text">Antigravity<span class="tab-sub">Google</span></span><span class="tab-dot" aria-hidden="true"></span><span class="tab-new">更新</span></button>
+          <button type="button" class="tab-btn has-update" role="tab" id="tab-codex" data-tab="codex" data-update="2026-11-26" aria-controls="panel-codex" aria-selected="false" tabindex="-1"><span class="tab-text">Codex<span class="tab-sub">OpenAI</span></span><span class="tab-dot" aria-hidden="true"></span><span class="tab-new">更新</span></button>
+          <button type="button" class="tab-btn" role="tab" id="tab-antigravity" data-tab="antigravity" aria-controls="panel-antigravity" aria-selected="false" tabindex="-1"><span class="tab-text">Antigravity<span class="tab-sub">Google</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-workbuddy" data-tab="workbuddy" aria-controls="panel-workbuddy" aria-selected="false" tabindex="-1"><span class="tab-text">WorkBuddy<span class="tab-sub">腾讯</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-hermes" data-tab="hermes" aria-controls="panel-hermes" aria-selected="false" tabindex="-1"><span class="tab-text">Hermes<span class="tab-sub">Nous</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-other" data-tab="other" aria-controls="panel-other" aria-selected="false" tabindex="-1"><span class="tab-text">其他<span class="tab-sub">12 条 · 侧边栏</span></span></button>
         </div>
-        <p class="tab-legend"><span><span class="lg-dot"></span><strong>红点 +「更新」</strong> = 该 Agent 本期有新版本、价格或规则变化，点开看过后标记即消失；无标记 = 本期无重大变化或已看过（本期有更新的仅 Antigravity）。</span><span>另见下方：<a href="#tldr">速览</a> · <a href="#follow">持续跟进</a> · <a href="#open">存疑事项</a></span></p>
+        <p class="tab-legend"><span><span class="lg-dot"></span><strong>红点 +「更新」</strong> = 该 Agent 本期有新版本、价格或规则变化，点开看过后标记即消失；无标记 = 本期无重大变化或已看过（本期有更新的仅 Codex）。</span><span>另见下方：<a href="#tldr">速览</a> · <a href="#follow">持续跟进</a> · <a href="#open">存疑事项</a></span></p>
 
       <!-- ============ DeepSeek ============ -->
       <section class="tool tab-panel" id="panel-deepseek" data-panel="deepseek" role="tabpanel" aria-labelledby="tab-deepseek" tabindex="0">
@@ -561,7 +561,7 @@
           <span class="badge">CLI 子 agent 已于 v0.115.0 转正（2026-03-16，最多 6 个并发）</span>
           <span class="badge warn">价格随使用界面与促销而不同，预算前先查费率卡</span>
         </div>
-        <div class="update-banner" role="note"><span class="u-dot" aria-hidden="true"></span><strong>本期有更新</strong><span>主力换代为 <strong>GPT-6.2 Astra / Sol</strong>：Astra $8 / $40，较 GPT-6 Astra 降价 20%；Sol $2 / $10 不变。两者可在 ChatGPT Work 和 Codex 中使用。</span><span class="u-date">2026-11-17</span></div>
+        <div class="update-banner" role="note"><span class="u-dot" aria-hidden="true"></span><strong>本期有更新</strong><span>OpenAI 修正 GPT-6.2 上线时的计费错误：11 月 17–26 日用量被错误打折，现已恢复正常计量——同样的活耗额度更快，<strong>Astra 快 40%、Sol 快 25%</strong>（与上线首周比）；不追收多用的部分，Go / Plus / Pro / Business 各补一次额度重置。另：<strong>12 月起 ChatGPT 与 Codex 将共用同一 token 额度</strong>。</span><span class="u-date">2026-11-26</span></div>
         <h3 class="sub">模型时间线</h3>
         <ul class="timeline">
           <li><span class="d">2025-09</span><span class="e">GPT-5-Codex 发布，号称可连续自主工作 7 小时以上。</span></li>
@@ -570,6 +570,7 @@
           <li><span class="d">2026-04-23</span><span class="e">GPT-5.5。</span></li>
           <li><span class="d">2026-07-09</span><span class="e">GPT-5.6 家族 GA：Sol（旗舰）、Terra、Luna 三档。</span></li>
           <li><span class="d">2026-11-17</span><span class="e">GPT-6.2 Astra / Sol 上线，成为 Codex 当前主力，可在 ChatGPT Work 和 Codex 中使用。</span></li>
+          <li><span class="d">2026-11-26</span><span class="e">OpenAI 修正 GPT-6.2 计费错误：额度消耗恢复正常，Astra 快 40%、Sol 快 25%（与上线首周比）；各付费套餐补一次额度重置。12 月起 ChatGPT 与 Codex 共用同一 token 额度。</span></li>
         </ul>
         <ul class="points">
           <li><strong>现行主力价格（GPT-6.2，2026-11-17）：</strong>Astra <strong>$8 / $40</strong>（输入 / 输出，每百万 token），较 GPT-6 Astra 降价 20%；Sol <strong>$2 / $10</strong>，与此前不变。此前 GPT-5.6 家族的价格（企业费率卡里 Sol $4 / $20、Terra $2 / $12、Luna $0.20 / $1.20）只作历史量级参考，不同界面、不同促销费率不同，别按单一数字做预算。</li>
@@ -579,7 +580,7 @@
         <div class="callout">
           <p><strong>关于 GPT-6.2 的可用范围：</strong>此前 GPT-6 / GPT-6.2 只在 OpenAI 企业费率卡里出现、一度被当作企业限量供应；2026 年 11 月 17 日起 GPT-6.2 Astra / Sol 已正式上线，明确可在 <strong>ChatGPT Work 和 Codex</strong> 中使用，不再只是费率卡上的一行。</p>
         </div>
-        <p class="src">来源：<a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531">OpenAI 社区（GPT-6.2 Astra 与 Sol 上线，2026-11-17）</a> · <a href="https://codex.danielvaughan.com/2026/03/27/codex-cli-in-2026-whats-new/">Codex CLI 2026 变化梳理</a> · <a href="https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing">OpenAI 官方企业费率卡</a> · <a href="https://www.llmreference.com/compare/gpt-5.5/gpt-5.6-sol">GPT-5.5 与 5.6-Sol 对比</a></p>
+        <p class="src">来源：<a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531">OpenAI 社区（GPT-6.2 Astra 与 Sol 上线，2026-11-17）</a> · <a href="https://betanews.com/article/gpt-6-2-billing-fix-astra-sol/">OpenAI 负责人 X 帖文引述（GPT-6.2 计费错误修正，2026-11-26）</a> · <a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits">OpenAI 帮助中心（ChatGPT 与 Codex 额度 12 月起共用）</a> · <a href="https://codex.danielvaughan.com/2026/03/27/codex-cli-in-2026-whats-new/">Codex CLI 2026 变化梳理</a> · <a href="https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing">OpenAI 官方企业费率卡</a> · <a href="https://www.llmreference.com/compare/gpt-5.5/gpt-5.6-sol">GPT-5.5 与 5.6-Sol 对比</a></p>
       </section>
 
       <!-- ============ Antigravity ============ -->
