@@ -398,7 +398,7 @@
     <div class="wrap">
 
       <header>
-        <div class="dateline">数据核查于 2026-12-05 · 静态快照，打开后不会自动更新</div>
+        <div class="dateline">数据核查于 2026-12-07 · 静态快照，打开后不会自动更新</div>
         <h1>你常用的 AI 编程工具，<br />到 2026 年 11 月变成了什么样</h1>
         <p class="lede">覆盖 DeepSeek 模型与 Harness、Cursor、Codex、Antigravity、WorkBuddy、Hermes 七项，另在「其他」页收了 Kimi、GLM、Qwen、Trae、MiniMax、文心 / Comate、Claude Code、Copilot、Windsurf、Cline / Roo Code、Aider / OpenHands、Kiro 共 12 条。先说最重要的一条：<strong>你说的「DeepSeek V4.1 Flash」是官方正式名</strong>，当前线上版本是 10 月 17 日的检查点 V4.1-Flash-1017，API 模型名 <code>deepseek-flash</code>，也是目前性价比最高的编程模型之一。</p>
       </header>
@@ -408,14 +408,14 @@
           <button type="button" class="tab-btn" role="tab" id="tab-pay" data-tab="pay" aria-controls="panel-pay" aria-selected="true"><span class="tab-text">对照表<span class="tab-sub">总览 · 默认</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-deepseek" data-tab="deepseek" aria-controls="panel-deepseek" aria-selected="false" tabindex="-1"><span class="tab-text">DeepSeek<span class="tab-sub">模型</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-harness" data-tab="harness" aria-controls="panel-harness" aria-selected="false" tabindex="-1"><span class="tab-text">Harness<span class="tab-sub">DeepSeek · dsh</span></span></button>
-          <button type="button" class="tab-btn" role="tab" id="tab-cursor" data-tab="cursor" aria-controls="panel-cursor" aria-selected="false" tabindex="-1"><span class="tab-text">Cursor<span class="tab-sub">编辑器</span></span></button>
-          <button type="button" class="tab-btn has-update" role="tab" id="tab-codex" data-tab="codex" data-update="2026-12-02" aria-controls="panel-codex" aria-selected="false" tabindex="-1"><span class="tab-text">Codex<span class="tab-sub">OpenAI</span></span><span class="tab-dot" aria-hidden="true"></span><span class="tab-new">更新</span></button>
+          <button type="button" class="tab-btn has-update" role="tab" id="tab-cursor" data-tab="cursor" data-update="2026-12-07" aria-controls="panel-cursor" aria-selected="false" tabindex="-1"><span class="tab-text">Cursor<span class="tab-sub">编辑器</span></span><span class="tab-dot" aria-hidden="true"></span><span class="tab-new">更新</span></button>
+          <button type="button" class="tab-btn" role="tab" id="tab-codex" data-tab="codex" aria-controls="panel-codex" aria-selected="false" tabindex="-1"><span class="tab-text">Codex<span class="tab-sub">OpenAI</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-antigravity" data-tab="antigravity" aria-controls="panel-antigravity" aria-selected="false" tabindex="-1"><span class="tab-text">Antigravity<span class="tab-sub">Google</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-workbuddy" data-tab="workbuddy" aria-controls="panel-workbuddy" aria-selected="false" tabindex="-1"><span class="tab-text">WorkBuddy<span class="tab-sub">腾讯</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-hermes" data-tab="hermes" aria-controls="panel-hermes" aria-selected="false" tabindex="-1"><span class="tab-text">Hermes<span class="tab-sub">Nous</span></span></button>
           <button type="button" class="tab-btn" role="tab" id="tab-other" data-tab="other" aria-controls="panel-other" aria-selected="false" tabindex="-1"><span class="tab-text">其他<span class="tab-sub">12 条 · 侧边栏</span></span></button>
         </div>
-        <p class="tab-legend"><span><span class="lg-dot"></span><strong>红点 +「更新」</strong> = 该 Agent 本期有新版本、价格或规则变化，点开看过后标记即消失；无标记 = 本期无重大变化或已看过（本期有更新的仅 Codex）。</span><span>另见下方：<a href="#tldr">速览</a> · <a href="#follow">持续跟进</a> · <a href="#open">存疑事项</a></span></p>
+        <p class="tab-legend"><span><span class="lg-dot"></span><strong>红点 +「更新」</strong> = 该 Agent 本期有新版本、价格或规则变化，点开看过后标记即消失；无标记 = 本期无重大变化或已看过（本期有更新的仅 Cursor）。</span><span>另见下方：<a href="#tldr">速览</a> · <a href="#follow">持续跟进</a> · <a href="#open">存疑事项</a></span></p>
 
       <!-- ============ DeepSeek ============ -->
       <section class="tool tab-panel" id="panel-deepseek" data-panel="deepseek" role="tabpanel" aria-labelledby="tab-deepseek" tabindex="0">
@@ -517,17 +517,24 @@
         <div class="tool-head">
           <h2>Cursor</h2><span class="en">AI 代码编辑器</span>
         </div>
-        <p class="verdict">结论：产品形态已从「带 AI 的编辑器」变成 <strong>以 Agents Window 为中心的 agent 平台</strong>；价格体系 10 月刚大改，新购与续费完全是两套规则。</p>
+        <p class="verdict">结论：产品形态已从「带 AI 的编辑器」变成 <strong>以 Agents Window 为中心的 agent 平台</strong>；价格体系 10 月刚大改，新购与续费完全是两套规则。<strong>2026 年 12 月 7 日起，云端 Agent 默认支持多人协作</strong>，在 Slack / GitHub 等处唤起 Agent 的标签也从 <code>@Cursor</code> 改成了 <code>@Build</code>。</p>
         <div class="badges">
           <span class="badge">当前大版本 <b>Cursor 3</b>（2026-04-02）</span>
+          <span class="badge official">云端 Agent 多人协作（2026-12-07）</span>
           <span class="badge">11 月论坛可见构建号约 3.16–3.28</span>
           <span class="badge warn">定价为二手来源汇总，Cursor 未公布可计数的用量单位</span>
         </div>
-        <div class="update-banner" role="note"><span class="u-dot" aria-hidden="true"></span><strong>本期有更新</strong><span>个人版定价改为 <strong>The X Subscription</strong>（Plus $8 / Premium $30 / Super $100 / Ultra $200），旧 Pro $20 仅留老用户；11 月构建已推进到 3.16–3.28。</span><span class="u-date">2026-10-12 起</span></div>
+        <div class="update-banner" role="note"><span class="u-dot" aria-hidden="true"></span><strong>本期有更新</strong><span>官方 changelog 发布 <strong>「Multiplayer Agents Everywhere you Work」</strong>：云端 Agent 默认支持多人协作，队友可在 Slack / Teams / Linear / GitHub / Jira 里用 <strong>@Build</strong> 加入正在运行的 Agent 并接管；<strong>@Cursor 标签自 2026-12-07 起改为 @Build</strong>。</span><span class="u-date">2026-12-07</span></div>
         <ul class="points">
+          <li><strong>多人协作（2026-12-07）：</strong>云端 Agent 默认支持多人一起用。在 Slack、Microsoft Teams、Linear、GitHub、Jira 里 <code>@Build</code>，队友就能加入一个正在运行的 Agent、跟进它的进度并直接接管继续干活，不必等发起人回来。</li>
+          <li><strong>共享场景改用团队服务账号：</strong>多人共享的会话里，Agent 改用团队服务账号运行，<strong>不再加载发起人的个人密钥、文件和技能</strong>；用量按实际操作人计费，不再全算在发起人头上。</li>
+          <li><strong>@Cursor 改名 @Build：</strong>自 2026-12-07 起，原来在 Slack / GitHub 等处用 <code>@Cursor</code> 唤起 Agent 的标签统一改为 <code>@Build</code>，旧标签不再是入口。</li>
           <li><strong>Agents Window：</strong>多个 agent 并行跑在本地 / worktree / 云端 / 远程 SSH 之间，可本地↔云端交接，PR 审查直接在应用内完成。11 月更新日志新增云端 agent 开发环境、多仓库环境、接入 Microsoft Teams、Bugbot 努力等级、平铺式 Agents Window 与语音输入。</li>
           <li><strong>自研模型 Composer 2.5</strong>（2026-05-18）：基于 Moonshot Kimi K2.5 后训练，Cursor 内报告上下文 200K，SWE-Bench Multilingual 79.8%、Terminal-Bench 2.0 69.3%（Cursor 口径）。</li>
         </ul>
+        <div class="callout">
+          <p><strong>对你的实际影响：</strong>只用 Cursor 本地 IDE 的话，这次更新基本不受影响。如果你用云端 Agent，或习惯在 Slack / GitHub 里 <code>@Cursor</code> 叫 Agent：标签要改成 <code>@Build</code>，并到 Cloud Agents 设置里开启 <strong>Team Followups</strong>，队友才能加入并接管你的 Agent。</p>
+        </div>
         <div class="callout">
           <p><strong>Composer 2.5 的价格陷阱：</strong>宣传的 Standard 价 $0.50 / $2.50（输入/输出，每百万 token）<strong>不是默认档</strong>；默认的 Fast 档是 $3 / $15。用之前先在设置里确认自己在哪一档。</p>
         </div>
@@ -546,7 +553,7 @@
           </table>
           <p class="small">注意：即便在 Premium 及以上，Claude / GPT / Gemini 等第三方模型仍按 API 标价从预付额度里另扣。多个 11 月二手来源口径一致，但 Cursor 官方没有公布可计数的用量单位，<strong>从旧 Pro 切换据称是永久性的</strong>——切换前务必在 cursor.com/pricing 亲自核对。</p>
         </div>
-        <p class="src">来源：<a href="https://cursor.com/changelog/3-1">Cursor 官方更新日志（3.1）</a> · <a href="https://cursor.com/changelog/page/8">Cursor 更新日志存档</a> · <a href="https://codersera.com/blog/cursor-pricing-plans-spacex-grok-2026/">Codersera 定价汇总</a> · <a href="https://fastero.com/blog/cursor-pricing">Fastero 定价汇总</a></p>
+        <p class="src">来源：<a href="https://cursor.com/changelog">Cursor 官方 Changelog（Multiplayer Agents Everywhere you Work，2026-12-07）</a> · <a href="https://cursor.com/changelog/3-1">Cursor 官方更新日志（3.1）</a> · <a href="https://cursor.com/changelog/page/8">Cursor 更新日志存档</a> · <a href="https://codersera.com/blog/cursor-pricing-plans-spacex-grok-2026/">Codersera 定价汇总</a> · <a href="https://fastero.com/blog/cursor-pricing">Fastero 定价汇总</a></p>
       </section>
 
       <!-- ============ Codex ============ -->
